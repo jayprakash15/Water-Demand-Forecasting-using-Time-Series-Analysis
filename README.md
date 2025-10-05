@@ -1,6 +1,6 @@
 # Water Demand Forecasting using Time Series Analysis
 
-This project was part of my IIT Madras **Diploma in Business Data Management**. The objective was to collaborate with a real business and solve one of their operational problems using data.
+This project was part of my IIT Madras Diploma. The objective was to collaborate with a real business and solve one of their operational problems using data.
 
 For this project, I partnered with a facility management company in our residential society. They shared water consumption data under an NDA agreement. Due to confidentiality, I cannot share the raw data or financial details in this repository. However, the masked (removing sesitive information) project report, and code are included to illustrate the approach and methodology.
 
